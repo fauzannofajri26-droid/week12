@@ -1,0 +1,24 @@
+public class buku {
+    String judul;
+    String penulis;
+    double harga;
+
+    public buku(String judul, String penulis, double harga) {
+        this.judul = judul;
+        this.penulis = penulis;
+        this.harga = harga;
+    }
+
+    public void tampil() {
+        System.out.println("=== Data Buku ===");
+        System.out.println("Judul   : " + judul);
+        System.out.println("Penulis : " + penulis);
+        System.out.println("Harga   : Rp" + harga);
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        buku b1 = new buku("Laskar Pelangi", "Andrea Hirata", 85000);
+        b1.tampil();
+    }
+}
